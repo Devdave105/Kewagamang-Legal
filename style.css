@@ -2376,3 +2376,1148 @@ section {
         grid-template-columns: 1fr;
     }
 }
+/* =================================
+   MOBILE RESPONSIVE FIXES
+   Critical Mobile Optimizations
+   ================================= */
+
+/* Base Mobile Adjustments */
+@media (max-width: 768px) {
+    /* Container padding fix */
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    /* Typography scaling */
+    h1 {
+        font-size: 2.25rem;
+        line-height: 1.2;
+    }
+
+    h2 {
+        font-size: 1.875rem;
+        line-height: 1.3;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    p, .body-text {
+        font-size: 1rem;
+    }
+
+    .lead-text {
+        font-size: 1.25rem;
+    }
+
+    /* Section padding */
+    section {
+        padding: 60px 0;
+    }
+
+    /* Hero Section Mobile */
+    .hero {
+        padding: 140px 0 80px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .hero-ornament {
+        width: 50px;
+    }
+
+    .hero-label {
+        font-size: 0.75rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-description {
+        font-size: 1.0625rem;
+        margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-stats {
+        flex-direction: column;
+        gap: 2rem;
+        align-items: flex-start;
+    }
+
+    .stat-value {
+        font-size: 2.5rem;
+    }
+
+    .stat-label {
+        font-size: 0.875rem;
+    }
+
+    .hero-image-wrapper {
+        order: -1;
+    }
+
+    .floating-badge {
+        position: static;
+        margin-top: 1.5rem;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .badge-icon {
+        font-size: 1.5rem;
+    }
+
+    .badge-text {
+        font-size: 0.875rem;
+    }
+
+    /* Overview Section Mobile */
+    .overview-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .overview-image-feature {
+        max-width: 100%;
+    }
+
+    .image-caption {
+        padding: 1rem;
+        font-size: 0.875rem;
+    }
+
+    .overview-sidebar {
+        gap: 1.5rem;
+    }
+
+    .achievement-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .achievement-number {
+        font-size: 3rem;
+    }
+
+    .achievement-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .achievement-card.featured {
+        padding: 2.5rem 2rem;
+    }
+
+    .featured-icon {
+        font-size: 2.5rem;
+    }
+
+    /* Expertise Section Mobile */
+    .expertise-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .expertise-card.premium {
+        padding: 2.5rem 2rem;
+    }
+
+    .card-number {
+        font-size: 3rem;
+    }
+
+    .card-icon-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+
+    .card-title {
+        font-size: 1.5rem;
+    }
+
+    .card-description {
+        font-size: 1rem;
+    }
+
+    .cta-box {
+        padding: 3rem 2rem;
+    }
+
+    .cta-box-title {
+        font-size: 2rem;
+    }
+
+    .cta-box-text {
+        font-size: 1.125rem;
+    }
+
+    /* Why Section Mobile */
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .why-image {
+        height: 220px;
+    }
+
+    .why-content {
+        padding: 2.5rem 2rem;
+    }
+
+    .why-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .why-title {
+        font-size: 1.5rem;
+    }
+
+    .why-description {
+        font-size: 1rem;
+    }
+
+    /* Team Section Mobile */
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .team-image-wrapper {
+        height: 380px;
+    }
+
+    .team-info {
+        padding: 2rem 1.5rem;
+    }
+
+    .team-name {
+        font-size: 1.5rem;
+    }
+
+    .team-title {
+        font-size: 0.9375rem;
+    }
+
+    .team-bio {
+        font-size: 1rem;
+    }
+
+    .cta-box-inline {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2.5rem 2rem;
+        text-align: center;
+    }
+
+    .cta-box-inline h3 {
+        font-size: 1.75rem;
+    }
+
+    .cta-box-inline .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Insights Section Mobile */
+    .insights-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .insight-card.featured {
+        grid-row: span 1;
+        grid-column: span 1;
+    }
+
+    .insight-image,
+    .insight-card.featured .insight-image {
+        height: 250px;
+    }
+
+    .insight-content,
+    .insight-card.featured .insight-content {
+        padding: 2rem 1.5rem;
+    }
+
+    .insight-title,
+    .insight-card.featured .insight-title {
+        font-size: 1.375rem;
+    }
+
+    .insight-excerpt {
+        font-size: 1rem;
+    }
+
+    .newsletter-premium {
+        padding: 3rem 2rem;
+    }
+
+    .newsletter-content {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .newsletter-icon {
+        width: 50px;
+        height: 50px;
+        margin: 0 auto;
+    }
+
+    .newsletter-text {
+        text-align: center;
+    }
+
+    .newsletter-text h3 {
+        font-size: 1.75rem;
+    }
+
+    .newsletter-text p {
+        font-size: 1rem;
+    }
+
+    .newsletter-form-premium {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .newsletter-form-premium input {
+        width: 100%;
+        padding: 1rem 1.25rem;
+    }
+
+    .newsletter-form-premium .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Testimonials Mobile */
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .testimonial-card.premium {
+        padding: 2.5rem 2rem;
+    }
+
+    .testimonial-stars svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .testimonial-text {
+        font-size: 1.125rem;
+        margin-bottom: 2rem;
+    }
+
+    .testimonial-text::before {
+        font-size: 4rem;
+        top: -15px;
+    }
+
+    .testimonial-author {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .author-name {
+        font-size: 1rem;
+    }
+
+    /* CTA Banner Mobile */
+    .cta-banner-premium {
+        padding: 80px 0;
+    }
+
+    .cta-banner-background {
+        background-attachment: scroll;
+    }
+
+    .cta-banner-ornament {
+        width: 60px;
+    }
+
+    .cta-banner-title {
+        font-size: 2.25rem;
+        margin-bottom: 1rem;
+    }
+
+    .cta-banner-subtitle {
+        font-size: 1.25rem;
+        margin-bottom: 2.5rem;
+    }
+
+    /* Contact Section Mobile */
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .contact-form-premium {
+        padding: 2.5rem 2rem;
+    }
+
+    .form-title {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .form-group-premium input,
+    .form-group-premium textarea {
+        padding: 1rem 1.25rem;
+        font-size: 0.9375rem;
+    }
+
+    .contact-card {
+        padding: 2.5rem 2rem;
+    }
+
+    .contact-card-title {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+
+    .contact-details-list {
+        gap: 1.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .detail-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .detail-value {
+        font-size: 1rem;
+    }
+
+    .office-hours-premium {
+        padding: 1.5rem;
+    }
+
+    .office-hours-premium h4 {
+        font-size: 1.125rem;
+    }
+
+    .map-premium {
+        height: 300px;
+    }
+
+    /* Footer Mobile */
+    .footer-premium {
+        padding: 60px 0 30px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        margin-bottom: 3rem;
+    }
+
+    .footer-brand-section {
+        gap: 1.5rem;
+    }
+
+    .footer-logo {
+        font-size: 1.75rem;
+    }
+
+    .footer-logo .logo-sub {
+        font-size: 0.875rem;
+    }
+
+    .footer-tagline {
+        font-size: 1rem;
+    }
+
+    .footer-newsletter-compact h4 {
+        font-size: 1rem;
+    }
+
+    .footer-newsletter-form {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .footer-newsletter-form input {
+        width: 100%;
+        padding: 1rem 1.25rem;
+    }
+
+    .btn-footer-submit {
+        width: 100%;
+        height: 50px;
+    }
+
+    .footer-links-section {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .footer-heading {
+        font-size: 1rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .footer-links {
+        gap: 0.75rem;
+    }
+
+    .footer-links a {
+        font-size: 0.9375rem;
+    }
+
+    .footer-contact-list {
+        gap: 1rem;
+    }
+
+    .footer-contact-list li {
+        font-size: 0.9375rem;
+    }
+
+    .footer-contact-list svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .footer-divider {
+        margin: 3rem 0 2rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 1.25rem;
+        text-align: center;
+    }
+
+    .footer-copyright {
+        font-size: 0.875rem;
+    }
+
+    .footer-legal-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        font-size: 0.875rem;
+    }
+
+    /* Section Headers Mobile */
+    .section-header-premium {
+        margin-bottom: 3rem;
+    }
+
+    .section-label {
+        font-size: 0.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .title-accent {
+        width: 60px;
+        margin-bottom: 1.25rem;
+    }
+
+    .section-description {
+        font-size: 1.0625rem;
+    }
+
+    /* CTA Section Mobile */
+    .cta-section {
+        margin-top: 3rem;
+    }
+
+    .cta-section .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Button Adjustments Mobile */
+    .btn {
+        padding: 1rem 2rem;
+        font-size: 0.9375rem;
+    }
+
+    .btn-large {
+        padding: 1.125rem 2.25rem;
+        font-size: 1rem;
+    }
+
+    .btn-xl {
+        padding: 1.25rem 2.5rem;
+        font-size: 1.0625rem;
+    }
+
+    .btn-small {
+        padding: 0.875rem 1.75rem;
+        font-size: 0.875rem;
+    }
+
+    .btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* Back to Top Mobile */
+    .back-to-top {
+        width: 50px;
+        height: 50px;
+        bottom: 25px;
+        right: 25px;
+    }
+
+    .back-to-top svg {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* Extra Small Mobile (iPhone SE, small Android) */
+@media (max-width: 480px) {
+    /* Further typography reduction */
+    h1 {
+        font-size: 1.875rem;
+    }
+
+    h2 {
+        font-size: 1.625rem;
+    }
+
+    h3 {
+        font-size: 1.375rem;
+    }
+
+    /* Container tight spacing */
+    .container {
+        padding: 0 1rem;
+    }
+
+    /* Navigation */
+    .nav-container {
+        padding: 1.25rem 1rem;
+    }
+
+    .logo-main {
+        font-size: 1.375rem;
+    }
+
+    .logo-sub {
+        font-size: 0.75rem;
+    }
+
+    .nav-menu {
+        width: 100%;
+        padding: 5rem 2rem 3rem;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 120px 0 60px;
+    }
+
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .stat-value {
+        font-size: 2rem;
+    }
+
+    .stat-label {
+        font-size: 0.8125rem;
+    }
+
+    .floating-badge {
+        padding: 1rem 1.25rem;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Sections */
+    section {
+        padding: 50px 0;
+    }
+
+    /* Cards */
+    .expertise-card.premium,
+    .why-card,
+    .team-card.premium,
+    .testimonial-card.premium {
+        padding: 2rem 1.5rem;
+    }
+
+    .card-number {
+        font-size: 2.5rem;
+    }
+
+    .card-icon-wrapper {
+        width: 45px;
+        height: 45px;
+    }
+
+    .card-title {
+        font-size: 1.375rem;
+    }
+
+    .achievement-card {
+        padding: 1.75rem 1.25rem;
+    }
+
+    .achievement-number {
+        font-size: 2.5rem;
+    }
+
+    /* Insights */
+    .insight-image,
+    .insight-card.featured .insight-image {
+        height: 200px;
+    }
+
+    .insight-content,
+    .insight-card.featured .insight-content {
+        padding: 1.75rem 1.25rem;
+    }
+
+    .insight-title,
+    .insight-card.featured .insight-title {
+        font-size: 1.25rem;
+    }
+
+    /* Newsletter */
+    .newsletter-premium {
+        padding: 2.5rem 1.5rem;
+    }
+
+    .newsletter-text h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Testimonials */
+    .testimonial-card.premium {
+        padding: 2rem 1.5rem;
+    }
+
+    .testimonial-text {
+        font-size: 1rem;
+    }
+
+    .testimonial-text::before {
+        font-size: 3.5rem;
+    }
+
+    /* CTA Banner */
+    .cta-banner-premium {
+        padding: 60px 0;
+    }
+
+    .cta-banner-title {
+        font-size: 1.875rem;
+    }
+
+    .cta-banner-subtitle {
+        font-size: 1.125rem;
+    }
+
+    /* Contact */
+    .contact-form-premium {
+        padding: 2rem 1.5rem;
+    }
+
+    .form-title {
+        font-size: 1.5rem;
+    }
+
+    .contact-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .contact-card-title {
+        font-size: 1.5rem;
+    }
+
+    .map-premium {
+        height: 250px;
+    }
+
+    /* Footer */
+    .footer-premium {
+        padding: 50px 0 25px;
+    }
+
+    .footer-logo {
+        font-size: 1.5rem;
+    }
+
+    .footer-tagline {
+        font-size: 0.9375rem;
+    }
+
+    /* Preloader */
+    .preloader-emblem {
+        width: 100px;
+        height: 100px;
+    }
+
+    .emblem-outer {
+        width: 100px;
+        height: 100px;
+    }
+
+    .emblem-middle {
+        width: 75px;
+        height: 75px;
+        top: 12.5px;
+        left: 12.5px;
+    }
+
+    .emblem-inner {
+        width: 50px;
+        height: 50px;
+        top: 25px;
+        left: 25px;
+    }
+
+    .preloader-logo {
+        font-size: 2rem;
+    }
+
+    .preloader-address {
+        font-size: 1rem;
+        padding: 0 1rem;
+    }
+
+    .preloader-quote {
+        font-size: 1.125rem;
+        padding: 0 1rem;
+    }
+
+    .preloader-subtext {
+        font-size: 0.875rem;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: 0.9375rem 1.75rem;
+        font-size: 0.875rem;
+    }
+
+    .btn-large {
+        padding: 1rem 2rem;
+        font-size: 0.9375rem;
+    }
+
+    .btn-xl {
+        padding: 1.125rem 2.25rem;
+        font-size: 1rem;
+    }
+
+    /* Back to Top */
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .back-to-top svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Landscape Mobile Fixes */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        padding: 100px 0 60px;
+    }
+
+    .hero-image-wrapper {
+        max-height: 400px;
+    }
+
+    .team-image-wrapper {
+        height: 300px;
+    }
+
+    section {
+        padding: 50px 0;
+    }
+}
+
+/* Tablet Specific Fixes */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .hero-image-wrapper {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .overview-layout {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .insights-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .insight-card.featured {
+        grid-column: span 2;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Fix for very wide images on mobile */
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .hero-image-frame img,
+    .overview-image-feature img,
+    .why-image img,
+    .team-image-wrapper img,
+    .insight-image img {
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+/* Prevent horizontal scroll */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    * {
+        max-width: 100%;
+    }
+
+    .container {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+
+/* =================================
+   CTA BANNER ADDITIONAL MOBILE FIXES
+   ================================= */
+
+@media (max-width: 768px) {
+    .cta-banner-premium {
+        padding: 60px 0;
+        overflow: hidden;
+    }
+
+    .cta-banner-background {
+        background-attachment: scroll !important;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .cta-banner-background::after {
+        background: linear-gradient(135deg, rgba(9, 22, 36, 0.97), rgba(26, 35, 50, 0.95));
+    }
+
+    .cta-banner-content {
+        padding: 0 1rem;
+    }
+
+    .cta-banner-ornament {
+        width: 50px;
+        height: 2px;
+        margin: 0 auto 1.5rem;
+    }
+
+    .cta-banner-title {
+        font-size: 1.875rem !important;
+        line-height: 1.3;
+        margin-bottom: 1rem;
+        padding: 0 0.5rem;
+    }
+
+    .cta-banner-subtitle {
+        font-size: 1.125rem !important;
+        line-height: 1.5;
+        margin-bottom: 2rem;
+        padding: 0 0.5rem;
+    }
+
+    .cta-banner-content .btn-gold,
+    .cta-banner-content .btn-xl {
+        width: 100%;
+        padding: 1.125rem 2rem !important;
+        font-size: 0.9375rem !important;
+        justify-content: center;
+        display: flex;
+        max-width: 100%;
+    }
+
+    .cta-banner-content .btn svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cta-banner-premium {
+        padding: 50px 0;
+    }
+
+    .cta-banner-title {
+        font-size: 1.625rem !important;
+        margin-bottom: 0.875rem;
+    }
+
+    .cta-banner-subtitle {
+        font-size: 1rem !important;
+        margin-bottom: 1.75rem;
+    }
+
+    .cta-banner-content .btn-gold,
+    .cta-banner-content .btn-xl {
+        padding: 1rem 1.75rem !important;
+        font-size: 0.875rem !important;
+    }
+}
+
+@media (max-width: 375px) {
+    .cta-banner-title {
+        font-size: 1.5rem !important;
+        word-break: break-word;
+    }
+
+    .cta-banner-subtitle {
+        font-size: 0.9375rem !important;
+    }
+}
+
+/* =================================
+   MOBILE MENU ICONS & CONTACT INFO
+   ================================= */
+
+/* Desktop - hide icons and mobile contact */
+.nav-link svg,
+.mobile-contact-info {
+    display: none;
+}
+
+/* Mobile Menu Enhancements */
+@media (max-width: 768px) {
+    .nav-link {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-link svg {
+        display: block;
+        width: 22px;
+        height: 22px;
+        color: #B8975A;
+        flex-shrink: 0;
+    }
+
+    .nav-link:hover svg {
+        color: #D4B86E;
+    }
+
+    /* Mobile Contact Info Section */
+    .mobile-contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+        margin-top: 2rem;
+        padding-top: 2rem;
+        border-top: 2px solid rgba(184, 151, 90, 0.3);
+    }
+
+    .mobile-contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 0.9375rem;
+        line-height: 1.5;
+    }
+
+    .mobile-contact-item svg {
+        width: 20px;
+        height: 20px;
+        color: #B8975A;
+        flex-shrink: 0;
+        margin-top: 2px;
+    }
+
+    .mobile-contact-item a {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .mobile-contact-item a:hover {
+        color: #B8975A;
+    }
+
+    .mobile-contact-item span,
+    .mobile-contact-item a {
+        flex: 1;
+    }
+}
